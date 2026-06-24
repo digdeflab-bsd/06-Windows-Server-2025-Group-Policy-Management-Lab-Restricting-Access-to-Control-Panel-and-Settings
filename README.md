@@ -1,0 +1,1 @@
+# 06-Windows-Server-2025-Group-Policy-Management-Lab-Restricting-Access-to-Control-Panel-and-Settings
